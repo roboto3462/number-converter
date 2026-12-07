@@ -13,6 +13,10 @@ def convEleccion2(numDecimal, eleccion2):
         else:
             numConvertido.append(str(int(cociente) % division))
             cociente = int(cociente) // division
+    
+    # Fix si se va a convertir 0 de Decimal a Hexadecimal
+    if len(numConvertido) == 0:
+         numConvertido.append("0")
 
     # Si toca hexadecimal, remplaza las letras por numeros de 10 al 16 
     if eleccion2 == "HEXADECIMAL":
